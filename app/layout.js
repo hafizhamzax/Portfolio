@@ -21,12 +21,16 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className="bg-gray-950 text-white font-sans min-h-screen flex flex-col">
-        <Header />
-        <main className="flex-grow">{children}</main>
+      <body className="bg-slate-50 text-slate-900 font-sans min-h-screen flex flex-col relative overflow-x-hidden">
+        {/* Global Background Layer */}
+        <div
+          className="fixed inset-0 bg-[url('/bg-full.png')] bg-cover bg-center opacity-40 z-[-1]"
+          aria-hidden="true"
+        />
 
-        {/* Smooth separation */}
-        <div className=" bg-gradient-to-t from-gray-900 to-gray-950"></div>
+        <Header />
+        <main className="flex-grow relative z-0">{children}</main>
+
         <Footer />
       </body>
     </html>

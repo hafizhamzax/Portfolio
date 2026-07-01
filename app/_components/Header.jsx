@@ -16,7 +16,7 @@ export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="bg-gray-900/80 backdrop-blur-md text-white py-4 shadow-lg sticky top-0 z-50 border-b border-gray-800/50">
+    <header className="bg-transparent backdrop-blur-sm text-slate-900 py-4 sticky top-0 z-50 border-b border-slate-200/30 shadow-sm">
       <div className="container mx-auto flex justify-between items-center px-6">
         {/* Logo */}
         <h1 className="text-2xl font-bold">
@@ -38,7 +38,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="relative text-gray-300 hover:text-white transition-colors duration-300 after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-blue-400 after:transition-all after:duration-300 hover:after:w-full"
+              className="relative text-slate-600 hover:text-blue-600 transition-colors duration-300 after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-blue-600 after:transition-all after:duration-300 hover:after:w-full"
             >
               {link.label}
             </Link>
@@ -48,7 +48,7 @@ export default function Header() {
         {/* Mobile Hamburger Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="md:hidden text-gray-300 hover:text-white transition-colors duration-300 cursor-pointer p-2"
+          className="md:hidden text-slate-600 hover:text-blue-600 transition-colors duration-300 cursor-pointer p-2"
           aria-label="Toggle mobile menu"
         >
           {mobileMenuOpen ? <X size={26} /> : <Menu size={26} />}

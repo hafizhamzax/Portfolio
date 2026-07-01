@@ -4,7 +4,7 @@ import { FaGithub, FaLinkedin, FaEnvelope, FaTwitter } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-400 border-t border-gray-800 py-3">
+    <footer className="bg-white text-slate-500 border-t border-slate-200 py-6">
       <div className="container mx-auto px-4 text-center space-y-4">
         {/* --- Social Links --- */}
 
@@ -12,7 +12,7 @@ export default function Footer() {
         {/* --- Copyright --- */}
         <p className="text-sm">
           © {new Date().getFullYear()}{" "}
-          <span className="text-white font-semibold">Hamza</span> — All Rights Reserved
+          <span className="text-slate-900 font-semibold">Hamza</span> - All Rights Reserved
         </p>
 
 
